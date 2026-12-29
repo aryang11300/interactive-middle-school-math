@@ -1,0 +1,12 @@
+name = "math-workbook-metrics"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+
+[vars]
+# Only pages on this address may send or read metrics from a browser.
+ALLOWED_ORIGIN = "https://aryang11300.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "math-workbook-metrics"
+database_id = "PASTE-YOUR-DATABASE-ID-HERE"
